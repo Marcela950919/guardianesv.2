@@ -2800,7 +2800,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 92941156}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
-        m_MethodName: VolverAlMapa
+        m_MethodName: ReturnToMap
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -15659,7 +15659,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 92941156}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
-        m_MethodName: VolverAlMapa
+        m_MethodName: ReturnToMap
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -17962,8 +17962,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1429144516}
-        m_TargetAssemblyTypeName: VolverAEscena, Assembly-CSharp
-        m_MethodName: Volver
+        m_TargetAssemblyTypeName: ReturnToScene, Assembly-CSharp
+        m_MethodName: GoBack
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

@@ -535,8 +535,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 141523983}
-        m_TargetAssemblyTypeName: SegundoVideoReina, Assembly-CSharp
-        m_MethodName: Reproducir
+        m_TargetAssemblyTypeName: QueenSecondVideo, Assembly-CSharp
+        m_MethodName: Play
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3619,8 +3619,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1262129226}
-        m_TargetAssemblyTypeName: VolverAEscena, Assembly-CSharp
-        m_MethodName: Volver
+        m_TargetAssemblyTypeName: ReturnToScene, Assembly-CSharp
+        m_MethodName: GoBack
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

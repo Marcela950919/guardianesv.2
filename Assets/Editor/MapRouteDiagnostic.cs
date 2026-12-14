@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEditor;
 
+/// <summary>Automatic test of the map route: walks to the stadium and then to the Concha Acústica in Play mode.</summary>
 [InitializeOnLoad]
 internal static class MapRouteDiagnostic
 {
@@ -33,7 +34,7 @@ internal static class MapRouteDiagnostic
             double elapsed = EditorApplication.timeSinceStartup - _started;
             if (elapsed < 1) return;
             var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
-            if (_phase == 2 && scene.name == "Guardianes_reina") { Finish(true, "Estadio llegó; Concha llegó y abrió Guardianes_reina."); return; }
+            if (_phase == 2 && scene.name == "Guardianes_reina") { Finish(true, "Stadium reached; Concha reached and opened Guardianes_reina."); return; }
             if (_phase == 0)
             {
                 if (scene.path != "Assets/Scenes/mapa.unity") return;
@@ -45,21 +46,21 @@ internal static class MapRouteDiagnostic
                         { if (component.name == "EstadioLibertad") _stadium = component; if (component.name == "ConchaAcustica") _concha = component; }
                 }
                 bool accepted = (bool)_navigator.GetType().GetMethod("SelectDestination").Invoke(_navigator, new object[] { _stadium });
-                Debug.Log("[Test] Estadio accepted=" + accepted + " start=" + _start);
-                if (!accepted) { Finish(false, "Estadio rechazado"); return; }
+                Debug.Log("[Test] Stadium accepted=" + accepted + " start=" + _start);
+                if (!accepted) { Finish(false, "Stadium rejected"); return; }
                 _phase = 1; return;
             }
             bool travelling = (bool)_navigator.GetType().GetProperty("IsTravelling").GetValue(_navigator);
             string message = (string)_navigator.GetType().GetProperty("LastMessage").GetValue(_navigator);
             if (!travelling)
             {
-                Debug.Log("[Test] Parada phase=" + _phase + " pos=" + _navigator.transform.position + " status=" + message);
-                if (message == null || !message.StartsWith("Llegó")) { Finish(false, message); return; }
+                Debug.Log("[Test] Stop phase=" + _phase + " pos=" + _navigator.transform.position + " status=" + message);
+                if (message == null || !message.StartsWith("Arrived")) { Finish(false, message); return; }
                 if (_phase == 1)
                 {
                     _stadiumReached = true;
                     bool accepted = (bool)_navigator.GetType().GetMethod("SelectDestination").Invoke(_navigator, new object[] { _concha });
-                    if (!accepted) { Finish(false, "Concha rechazada"); return; }
+                    if (!accepted) { Finish(false, "Concha rejected"); return; }
                     _phase = 2;
                 }
             }

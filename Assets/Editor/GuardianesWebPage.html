@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Guardianes del Carnaval</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <style>
+      #jugar-capa { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+                    background: rgba(20, 12, 30, 0.82); z-index: 5; font-family: "Trebuchet MS", Arial, sans-serif; color: #fff; text-align: center; }
+      #jugar-capa h1 { margin: 0 0 6px; font-size: 34px; color: #ffd23f; text-shadow: 0 3px 0 #b3261e; }
+      #jugar-capa p { margin: 0 0 22px; font-size: 16px; opacity: .9; }
+      #jugar-boton { font-size: 26px; font-weight: bold; padding: 14px 46px; border: 0; border-radius: 40px; cursor: pointer; color: #fff;
+                     background: linear-gradient(90deg, #e63946, #f77f00, #2a9d8f); box-shadow: 0 6px 0 #6d1a1a; }
+      #jugar-boton:active { transform: translateY(3px); box-shadow: 0 3px 0 #6d1a1a; }
+    </style>
+  </head>
+  <body>
+    <div id="unity-container" class="unity-desktop">
+      <div id="unity-fullscreen-container" style="position: relative">
+        <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
+        <div id="unity-loading-container">
+          <div id="unity-loading-bar">
+            <div id="unity-logo"></div>
+            <div id="unity-progress-bar-empty">
+              <div id="unity-progress-bar-full"></div>
+            </div>
+          </div>
+        </div>
+        <div id="jugar-capa">
+          <h1>Guardianes del Carnaval</h1>
+          <p>Carnaval de Negros y Blancos · Pasto</p>
+          <button id="jugar-boton">▶ Jugar</button>
+        </div>
+      </div>
+      <div id="unity-warning"> </div>
+      <div id="unity-footer">
+        <div id="unity-logo-title-footer"></div>
+        <div id="unity-fullscreen-button"></div>
+        <div id="unity-build-title">Guardianes del Carnaval</div>
+      </div>
+    </div>
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+      var fullscreenContainer = document.querySelector("#unity-fullscreen-container");
+      var loadingContainer = document.querySelector("#unity-loading-container");
+      var progressBarFull = document.querySelector("#unity-progress-bar-full");
+
+      function unityShowBanner(msg, type) {
+        var warningBanner = document.querySelector("#unity-warning");
+        function updateBannerVisibility() { warningBanner.style.display = warningBanner.children.length ? 'block' : 'none'; }
+        var div = document.createElement('div');
+        div.innerHTML = msg;
+        warningBanner.appendChild(div);
+        if (type == 'error') div.style = 'background: red; padding: 10px;';
+        else {
+          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+          setTimeout(function() { warningBanner.removeChild(div); updateBannerVisibility(); }, 5000);
+        }
+        updateBannerVisibility();
+      }
+
+      var buildUrl = "Build";
+      var config = {
+        arguments: [],
+        frameworkUrl: buildUrl + "/Guardianes_Web.framework.js.unityweb",
+        codeUrl: buildUrl + "/Guardianes_Web.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        fullscreenElementID: "unity-fullscreen-container",
+        companyName: "DefaultCompany",
+        productName: "Guardianes del Carnaval",
+        productVersion: "0.1",
+        showBanner: unityShowBanner,
+        // los datos se unen en el navegador: no se guardan en la memoria del navegador
+        cacheControl: function () { return "no-store"; },
+      };
+
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        var meta = document.createElement('meta');
+        meta.name = 'viewport';
+        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
+        document.getElementsByTagName('head')[0].appendChild(meta);
+        document.querySelector("#unity-container").className = "unity-mobile";
+        canvas.className = "unity-mobile";
+      } else {
+        fullscreenContainer.style.width = "960px";
+        fullscreenContainer.style.height = "600px";
+      }
+
+      // GitHub no acepta archivos de más de 100 MB: los datos del juego están partidos
+      // en pedazos. Se descargan apenas se abre la página y aquí se vuelven a unir.
+      var PARTES = {PARTES};
+      var listas = 0;
+      var datos = Promise.all(Array.from({ length: PARTES }, function (_, i) {
+        var u = buildUrl + "/Guardianes_Web.data.part" + String(i).padStart(2, "0");
+        return fetch(u).then(function (r) {
+          if (!r.ok) throw new Error("No se pudo descargar " + u + " (" + r.status + ")");
+          return r.arrayBuffer();
+        }).then(function (b) {
+          listas++;
+          progressBarFull.style.width = (60 * listas / PARTES) + "%";
+          return b;
+        });
+      })).then(function (pedazos) { return URL.createObjectURL(new Blob(pedazos)); });
+
+      // Los navegadores no dejan sonar nada hasta que la persona hace clic:
+      // por eso el juego (y el video de inicio con su sonido) arranca con el botón "Jugar".
+      document.querySelector("#jugar-boton").onclick = function () {
+        document.querySelector("#jugar-capa").style.display = "none";
+        loadingContainer.style.display = "block";
+        var script = document.createElement("script");
+        script.src = buildUrl + "/Guardianes_Web.loader.js";
+        script.onload = function () {
+          datos.then(function (url) {
+            config.dataUrl = url;
+            return createUnityInstance(canvas, config, function (progress) {
+              if (progress < 1) {
+                loadingContainer.style.display = "block";
+                progressBarFull.style.width = (60 + 40 * progress) + "%";
+              } else {
+                loadingContainer.style.display = "none";
+              }
+            });
+          }).then(function (unityInstance) {
+            document.querySelector("#unity-fullscreen-button").onclick = function () { unityInstance.SetFullscreen(1); };
+          }).catch(function (message) { alert(message); });
+        };
+        document.body.appendChild(script);
+      };
+    </script>
+  </body>
+</html>

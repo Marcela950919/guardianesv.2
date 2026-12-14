@@ -13,7 +13,7 @@ public class ArtisanQuest : MonoBehaviour
     public float timeLimit = 30f;
     public int targetLogs = 3;
     public GameObject[] woodLogs;
-    [Tooltip("Pieza del Año Viejo que aparece al completar la misión.")]
+    [Tooltip("Año Viejo piece that appears when the mission is completed.")]
     public GameObject rewardPiece;
 
     [Header("UI & Accessibility (WCAG)")]
@@ -75,7 +75,7 @@ public class ArtisanQuest : MonoBehaviour
         if (questPanel != null) questPanel.SetActive(true);
         UpdateLogUI();
         SetLogsActive(true);
-        HideSubtitle(); // el Artesano ya lo explica y el panel muestra tiempo y troncos
+        HideSubtitle(); // the Artisan already explains it and the panel shows the time and the logs
     }
 
     /// <summary>
@@ -112,10 +112,10 @@ public class ArtisanQuest : MonoBehaviour
             audioSource.PlayOneShot(questCompleteSFX);
         }
 
-        // Mensaje al recibir la pieza del artesano
+        // Message when receiving the artisan's piece
         ShowSubtitle("¡Lo lograste! Recoge la ropa vieja y llévala al Año Viejo", 8f);
 
-        // Aparece la pieza del Año Viejo para que el jugador la recoja y la lleve al punto de entrega
+        // The Año Viejo piece appears so the player can pick it up and take it to the delivery point
         if (rewardPiece != null) rewardPiece.SetActive(true);
     }
 

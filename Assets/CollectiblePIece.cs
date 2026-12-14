@@ -1,19 +1,19 @@
 using UnityEngine;
 
 /// <summary>
-/// Pieza del Año Viejo: al tocarla, el jugador la carga sobre la cabeza
-/// hasta llevarla al punto de entrega (una pieza a la vez).
+/// Año Viejo piece: when touched, the player carries it on their head
+/// until taking it to the delivery point (one piece at a time).
 /// </summary>
 public class CollectiblePiece : MonoBehaviour
 {
-    private void OnTriggerEnter(Collider other) => Intentar(other);
+    private void OnTriggerEnter(Collider other) => TryPickUp(other);
 
-    // Si llegó con las manos ocupadas y se queda encima, la recoge apenas quede libre.
-    private void OnTriggerStay(Collider other) => Intentar(other);
+    // If the player arrived with their hands full and stays on top, it is picked up as soon as they are free.
+    private void OnTriggerStay(Collider other) => TryPickUp(other);
 
-    private void Intentar(Collider other)
+    private void TryPickUp(Collider other)
     {
         if (!other.CompareTag("Player") || GameManager.instance == null) return;
-        GameManager.instance.RecogerPieza(gameObject);
+        GameManager.instance.PickUpPiece(gameObject);
     }
 }

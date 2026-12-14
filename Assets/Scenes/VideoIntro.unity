@@ -283,7 +283,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 396337354}
         m_TargetAssemblyTypeName: VideoIntroController, Assembly-CSharp
-        m_MethodName: Continuar
+        m_MethodName: Continue
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

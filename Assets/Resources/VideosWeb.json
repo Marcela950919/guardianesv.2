@@ -1,0 +1,19 @@
+{
+    "videos": [
+        {
+            "scene": "VideoIntro",
+            "path": "Videointro",
+            "file": "WhatsApp Video 2026-12-09 at 7.27.47 PM.mp4"
+        },
+        {
+            "scene": "SeleccionPersonaje",
+            "path": "download",
+            "file": "download.mp4"
+        },
+        {
+            "scene": "Guardianes_reina",
+            "path": "Canvas/download",
+            "file": "download_2.mp4"
+        }
+    ]
+}

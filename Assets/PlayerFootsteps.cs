@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Serialization;
 
 /// <summary>
 /// Handles player movement sound feedback at set intervals to enhance accessibility.
@@ -12,6 +13,9 @@ public class PlayerFootsteps : MonoBehaviour
 
     [Header("Footstep Timing")]
     public float stepInterval = 0.4f;
+
+    [Tooltip("Footstep volume (0 = muted, 1 = full).")]
+    [FormerlySerializedAs("volumen")] [Range(0f, 1f)] public float volume = 0.3f;
 
     private float timer = 0f;
 
@@ -27,7 +31,7 @@ public class PlayerFootsteps : MonoBehaviour
     void Update()
     {
         // Check movement input from WASD or Arrow keys
-        // controles nuevos de Unity (Input System)
+        // Unity's new input controls (Input System)
         var k = Keyboard.current;
         float inputX = 0f, inputZ = 0f;
         if (k != null)
@@ -68,7 +72,7 @@ public class PlayerFootsteps : MonoBehaviour
     {
         if (audioSource != null && footstepSFX != null)
         {
-            audioSource.PlayOneShot(footstepSFX);
+            audioSource.PlayOneShot(footstepSFX, volume);
         }
     }
 }

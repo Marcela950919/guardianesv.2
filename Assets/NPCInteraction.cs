@@ -22,11 +22,20 @@ public class NPCInteraction : MonoBehaviour
     [Header("Timed Quest Option (Artisan)")]
     public bool startsArtisanQuest = false;   // Enable only on NPC_Artesano
 
+    // The reward piece (for example the mask of the Año Viejo Viajero) must be
+    // hidden at the start and appear only when the player reaches this character,
+    // even if it was left active in the scene while editing it.
+    private void Start()
+    {
+        if (rewardPiece != null && rewardPiece != gameObject && !transform.IsChildOf(rewardPiece.transform))
+            rewardPiece.SetActive(false);
+    }
+
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
         {
-            if (GameManager.instance != null) GameManager.instance.QuitarMensajeInicial();
+            if (GameManager.instance != null) GameManager.instance.ClearStartMessage();
 
             // Show the dialogue panel
             if (dialoguePanel != null)

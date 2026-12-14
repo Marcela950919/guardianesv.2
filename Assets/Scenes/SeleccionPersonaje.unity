@@ -497,8 +497,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1787240816}
-        m_TargetAssemblyTypeName: SeleccionPersonajeUI, Assembly-CSharp
-        m_MethodName: Volver
+        m_TargetAssemblyTypeName: CharacterSelectionUI, Assembly-CSharp
+        m_MethodName: GoBack
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -708,8 +708,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1787240816}
-        m_TargetAssemblyTypeName: SeleccionPersonajeUI, Assembly-CSharp
-        m_MethodName: Elegir
+        m_TargetAssemblyTypeName: CharacterSelectionUI, Assembly-CSharp
+        m_MethodName: Choose
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -840,8 +840,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1787240816}
-        m_TargetAssemblyTypeName: SeleccionPersonajeUI, Assembly-CSharp
-        m_MethodName: Elegir
+        m_TargetAssemblyTypeName: CharacterSelectionUI, Assembly-CSharp
+        m_MethodName: Choose
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1109,8 +1109,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1787240816}
-        m_TargetAssemblyTypeName: SeleccionPersonajeUI, Assembly-CSharp
-        m_MethodName: Elegir
+        m_TargetAssemblyTypeName: CharacterSelectionUI, Assembly-CSharp
+        m_MethodName: Choose
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1427,8 +1427,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1787240816}
-        m_TargetAssemblyTypeName: SeleccionPersonajeUI, Assembly-CSharp
-        m_MethodName: Elegir
+        m_TargetAssemblyTypeName: CharacterSelectionUI, Assembly-CSharp
+        m_MethodName: Choose
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

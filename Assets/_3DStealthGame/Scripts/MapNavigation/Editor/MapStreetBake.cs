@@ -3,6 +3,7 @@ using UnityEditor;
 using UnityEngine.AI;
 using System.Collections.Generic;
 
+/// <summary>Builds the street NavMesh of the map only from the allowed street strips (so the character never walks through buildings).</summary>
 public static class MapStreetBake
 {
     public static void Bake(Unity.AI.Navigation.NavMeshSurface surface, Transform corridors, Transform blockers, Transform streets)
@@ -66,7 +67,7 @@ public static class MapStreetBake
         var data = NavMeshBuilder.BuildNavMeshData(settings, sources, new Bounds(new Vector3(-13000, 2000, 10000), new Vector3(65000, 12000, 55000)), Vector3.zero, Quaternion.identity);
         foreach (var source in sources)
             if (source.sourceObject != null && source.sourceObject.name == "Temporary nav blocker chunk") Object.DestroyImmediate(source.sourceObject);
-        if (data == null) throw new System.InvalidOperationException("No se pudo construir el NavMesh de calles.");
+        if (data == null) throw new System.InvalidOperationException("The street NavMesh could not be built.");
         data.name = "StreetNavMesh";
         const string path = "Assets/_3DStealthGame/Navigation/Mapa/StreetNavMesh.asset";
         var saved = AssetDatabase.LoadAssetAtPath<NavMeshData>(path);
@@ -78,7 +79,7 @@ public static class MapStreetBake
         EditorUtility.SetDirty(saved);
         EditorUtility.SetDirty(surface);
         AssetDatabase.SaveAssets();
-        Debug.Log("NavMesh de calles: " + sources.Count + " fuentes; solo franjas centrales autorizadas.");
+        Debug.Log("Street NavMesh: " + sources.Count + " sources; only the allowed central strips.");
     }
 
     private static void AddMeshChunks(MeshCollider collider, List<NavMeshBuildSource> sources)
@@ -136,7 +137,7 @@ public static class MapStreetBake
         return !float.IsNegativeInfinity(height);
     }
 
-    [MenuItem("Guardianes/Mapa/Rehornear franjas de calles")]
+    [MenuItem("Guardianes/Map/Rebake street strips")]
     private static void RebakeSelectedMap()
     {
         Transform navigation = null, streets = null;
@@ -145,7 +146,7 @@ public static class MapStreetBake
             if (root.name == "MapNavigation") navigation = root.transform;
             if (root.name == "Calles") streets = root.transform;
         }
-        if (navigation == null || streets == null) { Debug.LogError("Abre mapa con MapNavigation y Calles."); return; }
+        if (navigation == null || streets == null) { Debug.LogError("Open the mapa scene (it needs MapNavigation and Calles)."); return; }
         var surface = navigation.GetComponentInChildren<Unity.AI.Navigation.NavMeshSurface>();
         Bake(surface, navigation.Find("StreetCorridors"), navigation.Find("Blockers"), streets);
         UnityEditor.SceneManagement.EditorSceneManager.SaveScene(UnityEditor.SceneManagement.EditorSceneManager.GetActiveScene());

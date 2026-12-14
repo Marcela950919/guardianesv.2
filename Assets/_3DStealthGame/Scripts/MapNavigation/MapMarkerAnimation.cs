@@ -1,10 +1,10 @@
 using UnityEngine;
 
 /// <summary>
-/// Punto de información del mapa: flota, gira y brilla.
-/// - Normal: brillo lavanda muy discreto.
-/// - Seleccionado (el personaje va hacia él): resplandor fucsia.
-/// - Visitado: una pequeña esfera turquesa encima.
+/// Information point of the map: it floats, spins and glows.
+/// - Normal: a very subtle lavender glow.
+/// - Selected (the character is going to it): fuchsia glow.
+/// - Visited: a small turquoise sphere on top.
 /// </summary>
 public class MapMarkerAnimation : MonoBehaviour
 {
@@ -13,7 +13,7 @@ public class MapMarkerAnimation : MonoBehaviour
     [SerializeField] private float _floatFrequency = 1.5f;
     [SerializeField] private float _maximumGlow = 0.18f;
     [SerializeField] private float _pulseSpeed = 1.5f;
-    [Tooltip("Brillo del resplandor fucsia cuando el personaje va hacia este punto.")]
+    [Tooltip("Strength of the fuchsia glow when the character is going to this point.")]
     [SerializeField] private float _selectedGlow = 1.1f;
     private Vector3 _initialPosition;
     private Quaternion _initialRotation;
@@ -54,7 +54,7 @@ public class MapMarkerAnimation : MonoBehaviour
         transform.localPosition = _initialPosition + (transform.parent != null ? transform.parent.InverseTransformVector(offset) : offset);
         transform.rotation = Quaternion.AngleAxis(Time.time * _rotationSpeed, Vector3.up) * _initialRotation;
 
-        if (_visitedIndicator == null && _destination != null && RecorridoMapa.Visitado(_destination.name)) CreateVisitedIndicator();
+        if (_visitedIndicator == null && _destination != null && MapTour.WasVisited(_destination.name)) CreateVisitedIndicator();
 
         if (_materials == null) return;
         bool selected = _navigator != null && _navigator.IsTravelling && _destination != null && _navigator.CurrentDestination == _destination;
@@ -62,18 +62,18 @@ public class MapMarkerAnimation : MonoBehaviour
         if (selected)
         {
             float pulse = 0.65f + 0.35f * Mathf.Sin(Time.time * 4f);
-            color = TemaGuardianes.Fucsia * (_selectedGlow * pulse);
+            color = GuardianesTheme.Fuchsia * (_selectedGlow * pulse);
         }
         else
         {
             float intensity = (Mathf.Sin(Time.time * _pulseSpeed) + 1f) * 0.5f * _maximumGlow;
-            color = TemaGuardianes.Lavanda * intensity;
+            color = GuardianesTheme.Lavender * intensity;
         }
         foreach (var m in _materials)
             if (m.HasProperty(EmissionColor)) m.SetColor(EmissionColor, color);
     }
 
-    /// <summary>Esfera turquesa pequeña encima del punto (sin colisión, para no estorbar los clics).</summary>
+    /// <summary>Small turquoise sphere above the point (without a collider, so it does not get in the way of clicks).</summary>
     private void CreateVisitedIndicator()
     {
         if (_renderer == null || _materials == null || _materials.Length == 0) return;
@@ -87,14 +87,14 @@ public class MapMarkerAnimation : MonoBehaviour
         _visitedIndicator.transform.position = new Vector3(bounds.center.x, bounds.max.y + size * 0.9f, bounds.center.z);
         _visitedIndicator.transform.localScale = Vector3.one * size / Mathf.Max(0.0001f, transform.lossyScale.x);
 
-        // mismo tipo de material del punto (así el sombreador ya está en el juego), pero turquesa
+        // same kind of material as the point (so the shader is already in the build), but turquoise
         _indicatorMaterial = new Material(_materials[0]);
         if (_indicatorMaterial.HasProperty(BaseMap)) _indicatorMaterial.SetTexture(BaseMap, null);
-        if (_indicatorMaterial.HasProperty(BaseColor)) _indicatorMaterial.SetColor(BaseColor, TemaGuardianes.Turquesa);
+        if (_indicatorMaterial.HasProperty(BaseColor)) _indicatorMaterial.SetColor(BaseColor, GuardianesTheme.Turquoise);
         if (_indicatorMaterial.HasProperty(EmissionColor))
         {
             _indicatorMaterial.EnableKeyword("_EMISSION");
-            _indicatorMaterial.SetColor(EmissionColor, TemaGuardianes.Turquesa * 0.8f);
+            _indicatorMaterial.SetColor(EmissionColor, GuardianesTheme.Turquoise * 0.8f);
         }
         _visitedIndicator.GetComponent<Renderer>().sharedMaterial = _indicatorMaterial;
     }

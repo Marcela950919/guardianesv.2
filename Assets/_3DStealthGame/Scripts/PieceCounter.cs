@@ -1,29 +1,30 @@
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Serialization;
 using TMPro;
 
 public class PieceCounter : MonoBehaviour
 {
     public static PieceCounter Instance;
 
-    [Header("Interfaz")]
+    [Header("UI")]
     public TMP_Text piecesText;
     public int totalPieces = 10;
 
-    [Header("Sonidos")]
-    [Tooltip("Suena al recoger una pieza. Si está vacío, usa el de recoger piezas del Año Viejo.")]
-    public AudioClip sonidoRecoger;
-    [Tooltip("Suena al completar todas las piezas. Si está vacío, usa el sonido de victoria.")]
-    public AudioClip sonidoCompleto;
-    [Range(0f, 1f)] public float volumen = 0.9f;
+    [Header("Sounds")]
+    [Tooltip("Plays when a piece is picked up. If empty, the Año Viejo piece pickup sound is used.")]
+    [FormerlySerializedAs("sonidoRecoger")] public AudioClip pickupSound;
+    [Tooltip("Plays when all pieces are complete. If empty, the victory sound is used.")]
+    [FormerlySerializedAs("sonidoCompleto")] public AudioClip completeSound;
+    [FormerlySerializedAs("volumen")] [Range(0f, 1f)] public float volume = 0.9f;
     AudioSource m_Audio;
 
-    [Header("Evento al completar")]
+    [Header("Event when complete")]
     public UnityEvent onAllPiecesCollected;
 
-    /// <summary>Se llama cada vez que se recoge una pieza, con el total recogido.</summary>
-    public event System.Action<int> PiezaRecogida;
-    public int Recogidas => collectedPieces;
+    /// <summary>Called every time a piece is picked up, with the total collected.</summary>
+    public event System.Action<int> PieceCollected;
+    public int Collected => collectedPieces;
 
     private int collectedPieces = 0;
     private bool completedTriggered = false;
@@ -36,33 +37,33 @@ public class PieceCounter : MonoBehaviour
         }
         else if (Instance != this)
         {
-            // Solo quita este componente duplicado; no borra el objeto (podría ser el Canvas o el texto).
-            Debug.LogWarning("Hay más de un PieceCounter en la escena. Se ignora el de " + name, this);
+            // Only removes this duplicated component; it does not delete the object (it could be the Canvas or the text).
+            Debug.LogWarning("There is more than one PieceCounter in the scene. Ignoring the one on " + name, this);
             Destroy(this);
         }
     }
 
     private void Start()
     {
-        if (sonidoRecoger == null) sonidoRecoger = Resources.Load<AudioClip>("Sonidos/recoleccion");
-        if (sonidoCompleto == null) sonidoCompleto = Resources.Load<AudioClip>("Sonidos/victoria");
+        if (pickupSound == null) pickupSound = Resources.Load<AudioClip>("Sonidos/recoleccion");
+        if (completeSound == null) completeSound = Resources.Load<AudioClip>("Sonidos/victoria");
         m_Audio = gameObject.AddComponent<AudioSource>();
         m_Audio.playOnAwake = false;
-        m_Audio.spatialBlend = 0f; // se oye igual en toda la pantalla
+        m_Audio.spatialBlend = 0f; // heard the same across the whole screen
         UpdateUI();
     }
 
     public void AddPiece(int amount = 1)
     {
         collectedPieces += amount;
-        if (m_Audio != null && sonidoRecoger != null) m_Audio.PlayOneShot(sonidoRecoger, volumen);
-        PiezaRecogida?.Invoke(collectedPieces);
+        if (m_Audio != null && pickupSound != null) m_Audio.PlayOneShot(pickupSound, volume);
+        PieceCollected?.Invoke(collectedPieces);
         UpdateUI();
 
         if (!completedTriggered && collectedPieces >= totalPieces)
         {
             completedTriggered = true;
-            if (m_Audio != null && sonidoCompleto != null) m_Audio.PlayOneShot(sonidoCompleto, volumen);
+            if (m_Audio != null && completeSound != null) m_Audio.PlayOneShot(completeSound, volume);
             onAllPiecesCollected?.Invoke();
         }
     }

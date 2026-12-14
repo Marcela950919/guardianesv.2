@@ -3,6 +3,7 @@ using UnityEngine.AI;
 using System.Collections.Generic;
 
 [RequireComponent(typeof(NavMeshAgent), typeof(CapsuleCollider))]
+/// <summary>Moves the character along the map streets (NavMesh) to the chosen destination without crossing buildings.</summary>
 public class AjMapNavigator : MonoBehaviour
 {
     [Header("References")]
@@ -55,17 +56,17 @@ public class AjMapNavigator : MonoBehaviour
     private void Start()
     {
         SetWalking(false);
-        VolverAlUltimoPunto();
-        if (!_agent.isOnNavMesh) Report("AJ no está sobre una calle navegable. Revisa el punto inicial.");
+        ReturnToLastPoint();
+        if (!_agent.isOnNavMesh) Report("AJ is not on a walkable street. Check the start point.");
     }
 
-    /// <summary>Al volver de un minijuego, pone a AJ en el punto donde estaba antes de entrar.</summary>
-    private void VolverAlUltimoPunto()
+    /// <summary>When coming back from a mini-game, puts AJ at the point where it was before entering.</summary>
+    private void ReturnToLastPoint()
     {
-        if (!RecorridoMapa.VolverAlUltimoPunto || !RecorridoMapa.HayPosicion) return;
-        RecorridoMapa.VolverAlUltimoPunto = false;
-        if (!_agent.enabled || !_agent.Warp(RecorridoMapa.UltimaPosicion)) return;
-        transform.SetPositionAndRotation(_agent.nextPosition, RecorridoMapa.UltimaRotacion);
+        if (!MapTour.ReturnToLastPoint || !MapTour.HasPosition) return;
+        MapTour.ReturnToLastPoint = false;
+        if (!_agent.enabled || !_agent.Warp(MapTour.LastPosition)) return;
+        transform.SetPositionAndRotation(_agent.nextPosition, MapTour.LastRotation);
         _lastValidPosition = transform.position;
         _hasDestination = false;
     }
@@ -74,10 +75,10 @@ public class AjMapNavigator : MonoBehaviour
     {
         if (destination == null || !destination.Available)
         {
-            Report("Destino sin acceso conectado a las calles permitidas.");
+            Report("Destination has no access connected to the allowed streets.");
             return false;
         }
-        if (!_agent.enabled || !_agent.isOnNavMesh) { Report("AJ no está en el NavMesh de calles."); return false; }
+        if (!_agent.enabled || !_agent.isOnNavMesh) { Report("AJ is not on the street NavMesh."); return false; }
         var filter = new NavMeshQueryFilter { agentTypeID = _agent.agentTypeID, areaMask = _agent.areaMask };
         float approachDistance = Mathf.Max(_destinationTolerance, _agent.radius * 2f + _safetyMargin);
         float bestLength = float.PositiveInfinity;
@@ -98,15 +99,15 @@ public class AjMapNavigator : MonoBehaviour
         }
         if (float.IsPositiveInfinity(bestLength) || !_agent.CalculatePath(bestPosition, _requestedPath))
         {
-            Report("No existe un recorrido completo hasta este destino.");
+            Report("There is no complete path to this destination.");
             return false;
         }
-        if (!_agent.SetPath(_requestedPath)) { Report("No se pudo asignar el recorrido."); return false; }
+        if (!_agent.SetPath(_requestedPath)) { Report("The path could not be assigned."); return false; }
         _resolvedArrival = bestPosition;
         _agent.isStopped = false;
         CurrentDestination = destination;
         _hasDestination = true;
-        Report("En camino a " + destination.DisplayName);
+        Report("On the way to " + destination.DisplayName);
         return true;
     }
 
@@ -127,13 +128,13 @@ public class AjMapNavigator : MonoBehaviour
             if (!IsStepOnStreet(_lastValidPosition, proposed, filter))
             {
                 _agent.nextPosition = _lastValidPosition;
-                Stop("Límite del NavMesh en " + _lastValidPosition + " hacia " + proposed);
+                Stop("NavMesh limit at " + _lastValidPosition + " towards " + proposed);
                 return;
             }
             if (!IsStepClear(_lastValidPosition, proposed))
             {
                 _agent.nextPosition = _lastValidPosition;
-                Stop("Recorrido bloqueado por " + LastBlockReason + " en " + _lastValidPosition);
+                Stop("Path blocked by " + LastBlockReason + " at " + _lastValidPosition);
                 return;
             }
             transform.position = proposed;
@@ -148,15 +149,15 @@ public class AjMapNavigator : MonoBehaviour
         if (!_hasDestination || _agent.pathPending) return;
         if (_agent.pathStatus != NavMeshPathStatus.PathComplete)
         {
-            Stop("El recorrido dejó de estar conectado. AJ se detuvo.");
+            Stop("The path is no longer connected. AJ stopped.");
             return;
         }
         if (_agent.remainingDistance <= _agent.stoppingDistance + _safetyMargin
             && Vector3.Distance(transform.position, _resolvedArrival) <= _agent.stoppingDistance + _safetyMargin
             && _agent.velocity.magnitude <= Mathf.Max(_movingThreshold, _agent.speed * 0.05f))
         {
-            Stop("Llegó a " + (CurrentDestination != null ? CurrentDestination.DisplayName : "destino"));
-            RecorridoMapa.GuardarPosicion(transform.position, transform.rotation);
+            Stop("Arrived at " + (CurrentDestination != null ? CurrentDestination.DisplayName : "destination"));
+            MapTour.SavePosition(transform.position, transform.rotation);
             DestinationReached?.Invoke(CurrentDestination);
         }
     }

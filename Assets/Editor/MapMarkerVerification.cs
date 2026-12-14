@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEditor;
 using System.Collections.Generic;
 
+/// <summary>Automatic test of a map marker: clicks the Inem marker in Play mode and checks that the character walks there and the marker keeps its look.</summary>
 [InitializeOnLoad]
 internal static class MapMarkerVerification
 {
@@ -56,7 +57,7 @@ internal static class MapMarkerVerification
                 var mouse = UnityEngine.InputSystem.InputSystem.GetDevice<UnityEngine.InputSystem.Mouse>();
                 UnityEngine.InputSystem.InputSystem.QueueStateEvent(mouse, new UnityEngine.InputSystem.LowLevel.MouseState { position = new Vector2(screen.x, screen.y), buttons = 1 });
                 UnityEngine.InputSystem.InputSystem.QueueStateEvent(mouse, new UnityEngine.InputSystem.LowLevel.MouseState { position = new Vector2(screen.x, screen.y), buttons = 0 });
-                Debug.Log("[Test] Clic en Inem screen=" + screen + " start=" + _start);
+                Debug.Log("[Test] Click on Inem screen=" + screen + " start=" + _start);
                 _setup = true; return;
             }
             float moved = Vector3.Distance(_start, _player.transform.position);
@@ -70,7 +71,7 @@ internal static class MapMarkerVerification
                 bool fixedMarker = Vector3.Distance(_markerPosition, _destination.transform.position) < .1f;
                 bool originalColor = _renderer.sharedMaterial.GetColor("_BaseColor") == _baseColor;
                 float glow = _renderer.sharedMaterial.GetColor("_EmissionColor").maxColorComponent;
-                bool arrived = message.StartsWith("Llegó") && !_player.GetComponentInChildren<Animator>().GetBool("IsWalking");
+                bool arrived = message.StartsWith("Arrived") && !_player.GetComponentInChildren<Animator>().GetBool("IsWalking");
                 Debug.Log("[Test] moved=" + moved + " walked=" + _walking + " rotated=" + rotated + " fixedMarker=" + fixedMarker + " originalColor=" + originalColor + " glow=" + glow + " status=" + message);
                 Finish(arrived && rotated && fixedMarker && originalColor && glow <= .181f && _walking, message); return;
             }

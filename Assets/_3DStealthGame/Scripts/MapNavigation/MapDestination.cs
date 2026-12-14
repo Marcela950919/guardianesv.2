@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Serialization;
 
 public class MapDestination : MonoBehaviour
 {
@@ -7,17 +8,17 @@ public class MapDestination : MonoBehaviour
     [SerializeField] private string _displayName;
     [SerializeField] private Transform[] _alternateArrivalPoints;
 
-    [Header("Información del sector")]
-    [Tooltip("Nombre que ve el jugador (con tildes y espacios).")]
-    [SerializeField] private string _titulo;
-    [Tooltip("Lo que aprende el jugador al llegar. Aparece al llegar y en el resumen final del recorrido.")]
-    [TextArea(3, 8)] [SerializeField] private string _informacion;
+    [Header("Sector information")]
+    [Tooltip("Name the player sees (with accents and spaces).")]
+    [FormerlySerializedAs("_titulo")] [SerializeField] private string _title;
+    [Tooltip("What the player learns on arrival. Shown on arrival and in the final tour summary.")]
+    [FormerlySerializedAs("_informacion")] [TextArea(3, 8)] [SerializeField] private string _information;
 
-    // los textos de cada punto están en InfoRecorrido.cs; si un punto no está ahí, se usa lo del Inspector
-    public string Titulo => InfoRecorrido.Buscar(out var i, _displayName, _titulo, name) ? i.titulo
-        : (string.IsNullOrEmpty(_titulo) ? _displayName : _titulo);
-    public string Informacion => InfoRecorrido.Buscar(out var i, _displayName, _titulo, name) ? i.texto : _informacion;
-    public string Resumen => InfoRecorrido.Buscar(out var i, _displayName, _titulo, name) ? i.resumen : Informacion;
+    // the texts of each point live in TourInfo.cs; if a point is not there, the Inspector values are used
+    public string Title => TourInfo.Find(out var i, _displayName, _title, name) ? i.title
+        : (string.IsNullOrEmpty(_title) ? _displayName : _title);
+    public string Information => TourInfo.Find(out var i, _displayName, _title, name) ? i.text : _information;
+    public string Summary => TourInfo.Find(out var i, _displayName, _title, name) ? i.summary : Information;
 
     public Transform ArrivalPoint => _arrivalPoint;
     public int ArrivalPointCount => 1 + (_alternateArrivalPoints != null ? _alternateArrivalPoints.Length : 0);
