@@ -294,7 +294,7 @@ public class TourSummary : MonoBehaviour
         AddScrollBar(m_Summary.transform, m_SummaryScroll, new Vector2(-48, 86), new Vector2(-30, -126));
     }
 
-    /// <summary>Thin vertical bar on the right of a list: drag it or click it to scroll up and down.</summary>
+    /// <summary>Thin vertical bar on the right of a list (lavender track, fuchsia handle): drag it or click it to scroll up and down.</summary>
     static void AddScrollBar(Transform parent, ScrollRect sr, Vector2 min, Vector2 max)
     {
         var g = new GameObject("Barra para bajar", typeof(RectTransform), typeof(Image), typeof(Scrollbar));
@@ -303,17 +303,18 @@ public class TourSummary : MonoBehaviour
         var gr = (RectTransform)g.transform;
         gr.anchorMin = new Vector2(1, 0); gr.anchorMax = new Vector2(1, 1); gr.pivot = new Vector2(1, 0.5f);
         gr.offsetMin = min; gr.offsetMax = max;
-        g.GetComponent<Image>().color = new Color(1f, 1f, 1f, 0.18f);
+        var track = g.GetComponent<Image>(); track.color = new Color(GuardianesTheme.Lavender.r, GuardianesTheme.Lavender.g, GuardianesTheme.Lavender.b, 0.25f);
+        g.AddComponent<ThemeIgnore>(); // keeps these colors (the theme does not restyle the bar)
         var area = new GameObject("Area", typeof(RectTransform));
         area.transform.SetParent(g.transform, false);
         var ar = (RectTransform)area.transform; ar.anchorMin = Vector2.zero; ar.anchorMax = Vector2.one; ar.offsetMin = ar.offsetMax = Vector2.zero;
         var handle = new GameObject("Mango", typeof(RectTransform), typeof(Image));
         handle.transform.SetParent(area.transform, false);
         var hr = (RectTransform)handle.transform; hr.anchorMin = Vector2.zero; hr.anchorMax = new Vector2(1, 0.3f); hr.offsetMin = hr.offsetMax = Vector2.zero;
-        var img = handle.GetComponent<Image>(); img.color = new Color(1f, 0.83f, 0.29f);
+        var img = handle.GetComponent<Image>(); img.color = GuardianesTheme.Fuchsia; // Guardianes palette: fuchsia handle
         var sb = g.GetComponent<Scrollbar>();
         sb.handleRect = hr; sb.targetGraphic = img; sb.direction = Scrollbar.Direction.BottomToTop;
-        var c = sb.colors; c.highlightedColor = new Color(1f, 0.92f, 0.6f); c.pressedColor = new Color(0.9f, 0.7f, 0.2f); sb.colors = c;
+        var c = sb.colors; c.normalColor = Color.white; c.highlightedColor = new Color(1.15f, 1.15f, 1.15f); c.pressedColor = new Color(0.8f, 0.8f, 0.8f); sb.colors = c;
         sr.verticalScrollbar = sb;
         sr.verticalScrollbarVisibility = ScrollRect.ScrollbarVisibility.AutoHide; // only visible when there is more text below
     }
