@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 using TMPro;
 
@@ -10,7 +11,7 @@ public class DanzanteMiniGame : MonoBehaviour
     public Image characterPortraitImage;     // Objeto RetratoPersonaje
     public Slider progressBar;                // Objeto BarraAserrin
 
-    [Header("Contenido y Configuración")]
+    [Header("Contenido y ConfiguraciÃ³n")]
     public Sprite npcPortrait;                // 2D photo of the dancer
     public GameObject rewardPiece;            // Objeto PiezaAnoViejo (1)
     public int requiredPresses = 10;          // Number of times to press Space
@@ -23,9 +24,10 @@ public class DanzanteMiniGame : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            if (GameManager.instance != null) GameManager.instance.QuitarMensajeInicial();
             if (dialoguePanel != null) dialoguePanel.SetActive(true);
 
-            // Asignar foto del Danzante
+            // Asignar foto del AÃ±o Viejo BailarÃ­n
             if (characterPortraitImage != null && npcPortrait != null)
             {
                 characterPortraitImage.sprite = npcPortrait;
@@ -36,7 +38,7 @@ public class DanzanteMiniGame : MonoBehaviour
                 // Start the minigame
                 if (dialogueText != null) 
                 {
-                    dialogueText.text = "¡Al ritmo del Carnaval! Presiona la tecla ESPACIO " + requiredPresses + " veces para empacar el aserrín.";
+                    dialogueText.text = "Â¡Soy el AÃ±o Viejo BailarÃ­n! Zapatea conmigo al ritmo del carnaval: presiona ESPACIO " + requiredPresses + " veces para llenar el costal de aserrÃ­n.";
                 }
 
                 if (progressBar != null)
@@ -51,7 +53,7 @@ public class DanzanteMiniGame : MonoBehaviour
             else
             {
                 // If you have already completed it previously
-                if (dialogueText != null) dialogueText.text = "¡Qué gran energía! Ya me ayudaste a llenar el saco de aserrín.";
+                if (dialogueText != null) dialogueText.text = "Â¡QuÃ© buen zapateo! Ya llenamos el costal de aserrÃ­n.";
                 if (progressBar != null) progressBar.gameObject.SetActive(false);
             }
         }
@@ -60,7 +62,7 @@ public class DanzanteMiniGame : MonoBehaviour
     private void Update()
     {
         // Detect whether the player is inside the zone and presses SPACE
-        if (isGameActive && !isCompleted && Input.GetKeyDown(KeyCode.Space))
+        if (isGameActive && !isCompleted && Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             currentPresses++;
 
@@ -79,7 +81,7 @@ public class DanzanteMiniGame : MonoBehaviour
                 // Victory message
                 if (dialogueText != null)
                 {
-                    dialogueText.text = "¡Excelente zapateo! Has empacado todo el aserrín. Toma el relleno para el Año Viejo.";
+                    dialogueText.text = "Â¡Eso es bailar! El costal quedÃ³ lleno de aserrÃ­n. Pasa por encima para recogerlo y llÃ©valo al AÃ±o Viejo.";
                 }
 
                 // Hide the bar and show the reward

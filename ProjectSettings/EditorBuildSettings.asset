@@ -6,13 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/VideoIntro.unity
+    guid: a4459af2a2f8bdf419747ed8cd3855af
+  - enabled: 1
+    path: Assets/Scenes/SeleccionPersonaje.unity
+    guid: 75bd61bd0ae163e4cbe8415d0e703939
+  - enabled: 1
     path: Assets/Scenes/mapa.unity
-    guid: db3b43edb78a3784ebbe9d18a6a43184
+    guid: b773682eb2167904b86919e8426117f6
   - enabled: 1
     path: Assets/Scenes/Guardianes_reina.unity
-    guid: d3b5ccee071908d45ad9386e9c1c762d
+    guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/Juegoviejo.unity
     guid: e28b9522d08b12248ab14b7ac0b6baf6
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}

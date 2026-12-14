@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 /// <summary>
 /// Handles player movement sound feedback at set intervals to enhance accessibility.
@@ -26,8 +27,16 @@ public class PlayerFootsteps : MonoBehaviour
     void Update()
     {
         // Check movement input from WASD or Arrow keys
-        float inputX = Input.GetAxisRaw("Horizontal");
-        float inputZ = Input.GetAxisRaw("Vertical");
+        // controles nuevos de Unity (Input System)
+        var k = Keyboard.current;
+        float inputX = 0f, inputZ = 0f;
+        if (k != null)
+        {
+            if (k.aKey.isPressed || k.leftArrowKey.isPressed) inputX -= 1f;
+            if (k.dKey.isPressed || k.rightArrowKey.isPressed) inputX += 1f;
+            if (k.sKey.isPressed || k.downArrowKey.isPressed) inputZ -= 1f;
+            if (k.wKey.isPressed || k.upArrowKey.isPressed) inputZ += 1f;
+        }
 
         bool isMoving = (inputX != 0 || inputZ != 0);
 

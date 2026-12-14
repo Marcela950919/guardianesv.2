@@ -26,6 +26,8 @@ public class NPCInteraction : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            if (GameManager.instance != null) GameManager.instance.QuitarMensajeInicial();
+
             // Show the dialogue panel
             if (dialoguePanel != null)
             {

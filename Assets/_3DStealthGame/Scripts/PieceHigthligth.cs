@@ -18,11 +18,22 @@ public class PieceHighlight : MonoBehaviour
     private Material matInstance;
     private static readonly int EmissionColorId = Shader.PropertyToID("_EmissionColor");
 
+    private void OnEnable()
+    {
+        // al volver a activarse (por ejemplo, si la pieza se cayó en otro sitio) flota desde su nueva posición
+        startPos = transform.position;
+        SubirSobreLoQueTengaDebajo();
+    }
+
     private void Start()
     {
         startPos = transform.position;
+        SubirSobreLoQueTengaDebajo();
 
-        Renderer rend = GetComponentInChildren<Renderer>();
+        // el primer renderer visible (la figura original puede estar escondida debajo del modelo 3D)
+        Renderer rend = null;
+        foreach (var r in GetComponentsInChildren<Renderer>())
+            if (r.enabled) { rend = r; break; }
         if (rend != null)
         {
             matInstance = rend.material; // Instancia propia para no alterar otros objetos
@@ -31,6 +42,34 @@ public class PieceHighlight : MonoBehaviour
                 matInstance.EnableKeyword("_EMISSION");
             }
         }
+    }
+
+    /// <summary>
+    /// Si la pieza quedó metida en una mesa u otro mueble (por ejemplo, al agrandarla), la sube
+    /// para que flote y gire encima en vez de atravesarlo.
+    /// </summary>
+    private void SubirSobreLoQueTengaDebajo()
+    {
+        var b = new Bounds(transform.position, Vector3.zero);
+        bool hay = false;
+        foreach (var r in GetComponentsInChildren<Renderer>())
+        {
+            if (!r.enabled) continue;
+            if (!hay) { b = r.bounds; hay = true; } else b.Encapsulate(r.bounds);
+        }
+        if (!hay) return;
+        float desde = b.max.y + 3f;
+        float arribaDeTodo = float.MinValue;
+        foreach (var hit in Physics.RaycastAll(new Vector3(b.center.x, desde, b.center.z), Vector3.down, desde - b.min.y + 0.01f, ~0, QueryTriggerInteraction.Ignore))
+        {
+            if (hit.collider.transform.IsChildOf(transform)) continue;
+            if (hit.collider is TerrainCollider || hit.collider.CompareTag("Player")) continue;
+            if (hit.collider.attachedRigidbody != null && !hit.collider.attachedRigidbody.isKinematic) continue; // algo que se mueve
+            if (hit.point.y > arribaDeTodo) arribaDeTodo = hit.point.y;
+        }
+        if (arribaDeTodo == float.MinValue) return;
+        float subir = arribaDeTodo + floatAmplitude + 0.1f - b.min.y;
+        if (subir > 0f) startPos.y += subir;
     }
 
     private void Update()

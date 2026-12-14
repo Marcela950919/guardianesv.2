@@ -13,6 +13,8 @@ public class ArtisanQuest : MonoBehaviour
     public float timeLimit = 30f;
     public int targetLogs = 3;
     public GameObject[] woodLogs;
+    [Tooltip("Pieza del Año Viejo que aparece al completar la misión.")]
+    public GameObject rewardPiece;
 
     [Header("UI & Accessibility (WCAG)")]
     public GameObject questPanel;
@@ -50,7 +52,7 @@ public class ArtisanQuest : MonoBehaviour
         currentTime -= Time.deltaTime;
         if (timerText != null)
         {
-            timerText.text = "Time: " + Mathf.CeilToInt(currentTime) + "s";
+            timerText.text = "Tiempo: " + Mathf.CeilToInt(currentTime) + " s";
         }
 
         if (currentTime <= 0f)
@@ -73,7 +75,7 @@ public class ArtisanQuest : MonoBehaviour
         if (questPanel != null) questPanel.SetActive(true);
         UpdateLogUI();
         SetLogsActive(true);
-        ShowSubtitle("[Quest started: Collect 3 logs before time runs out]");
+        HideSubtitle(); // el Artesano ya lo explica y el panel muestra tiempo y troncos
     }
 
     /// <summary>
@@ -91,7 +93,7 @@ public class ArtisanQuest : MonoBehaviour
             audioSource.PlayOneShot(logCollectSFX);
         }
 
-        ShowSubtitle("[Wood log collected: " + collectedLogs + " / " + targetLogs + "]");
+        ShowSubtitle("¡Tronco recogido!", 2f);
 
         if (collectedLogs >= targetLogs)
         {
@@ -111,13 +113,10 @@ public class ArtisanQuest : MonoBehaviour
         }
 
         // Mensaje al recibir la pieza del artesano
-        ShowSubtitle("[�Recibiste aserr�n para tu A�o Viejo!]");
+        ShowSubtitle("¡Lo lograste! Recoge la ropa vieja y llévala al Año Viejo", 8f);
 
-        // Connect with main GameManager to award 1 piece of the A�o Viejo
-        if (GameManager.instance != null)
-        {
-            GameManager.instance.CollectPiece();
-        }
+        // Aparece la pieza del Año Viejo para que el jugador la recoja y la lleve al punto de entrega
+        if (rewardPiece != null) rewardPiece.SetActive(true);
     }
 
     private void FailQuest()
@@ -131,14 +130,14 @@ public class ArtisanQuest : MonoBehaviour
             audioSource.PlayOneShot(questFailSFX);
         }
 
-        ShowSubtitle("[Time is up! Talk to the Artisan to try again]");
+        ShowSubtitle("Se acabó el tiempo. Vuelve con el Artesano para intentarlo otra vez", 8f);
     }
 
     private void UpdateLogUI()
     {
         if (logCounterText != null)
         {
-            logCounterText.text = "Wood Logs: " + collectedLogs + " / " + targetLogs;
+            logCounterText.text = "Troncos dorados: " + collectedLogs + " / " + targetLogs;
         }
     }
 
@@ -151,11 +150,19 @@ public class ArtisanQuest : MonoBehaviour
         }
     }
 
-    private void ShowSubtitle(string message)
+    private void ShowSubtitle(string message, float seconds)
     {
         if (subtitleText != null)
         {
             subtitleText.text = message;
+            subtitleText.gameObject.SetActive(true);
+            CancelInvoke(nameof(HideSubtitle));
+            Invoke(nameof(HideSubtitle), seconds);
         }
+    }
+
+    private void HideSubtitle()
+    {
+        if (subtitleText != null) subtitleText.gameObject.SetActive(false);
     }
 }

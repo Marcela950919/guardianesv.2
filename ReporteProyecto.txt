@@ -1,0 +1,522 @@
+﻿REPORTE DEL PROYECTO GUARDIANES  (13/12/2026 10:02:15 p. m.)
+
+Escenas del juego (Build Settings):
+  Assets/Scenes/VideoIntro.unity
+  Assets/Scenes/SeleccionPersonaje.unity
+  Assets/Scenes/mapa.unity
+  Assets/Scenes/Guardianes_reina.unity
+  Assets/Scenes/Juegoviejo.unity
+
+Archivos que usa el juego: 984  (1011,3 MB en el proyecto, antes de comprimir)
+Los 25 más pesados que sí se usan:
+     95,3 MB  Assets/_3DStealthGame/Prefabs/partes corona/corona completa/Meshy_AI_golden_crown_frangipani_20261201_image-to-3d-texture.fbx
+     50,4 MB  Assets/Resources/Videos/3_carnavalito.mp4
+     45,8 MB  Assets/Resources/Videos/7_blancos.mp4
+     44,2 MB  Assets/Resources/Videos/4_canto.mp4
+     36,1 MB  Assets/_3DStealthGame/Prefabs/partes corona/frangipani_remesh_3k_/Meshy_AI_frangipani_remesh_3k__1201155702_texture_fbx/Meshy_AI_frangipani_remesh_3k__1201155702_texture.fbx
+     33,7 MB  Assets/_3DStealthGame/Prefabs/partes corona/stylized_side_ornamen/Meshy_AI_stylized_side_ornamen_1201161422_texture_fbx/Meshy_AI_stylized_side_ornamen_1201161422_texture.fbx
+     31,2 MB  Assets/Resources/Videos/6_negritos.mp4
+     28,7 MB  Assets/_3DStealthGame/Prefabs/partes corona/corona completa/Meshy_AI_golden_crown_frangipani_20261201_image-to-3d-texture.png
+     25,6 MB  Assets/_3DStealthGame/Prefabs/partes corona/stylized_circlet_band/Meshy_AI_stylized_circlet_band_1201160723_texture_fbx/Meshy_AI_stylized_circlet_band_1201160723_texture.fbx
+     23,6 MB  Assets/Resources/Videos/concha2.mp4
+     22,3 MB  Assets/_3DStealthGame/Art/Models/Characters/Players/MichellePBR@Idle.fbx
+     18,5 MB  Assets/Resources/Videos/5_pericles.mp4
+     17,0 MB  Assets/Resources/Videos/1_colorado.mp4
+     16,8 MB  Assets/_3DStealthGame/Prefabs/partes corona/frangipani_remesh_3k_/Meshy_AI_frangipani_remesh_3k__1201155702_texture_fbx/Meshy_AI_frangipani_remesh_3k__1201155702_texture.png
+     15,9 MB  Assets/_3DStealthGame/Prefabs/partes corona/stylized_side_ornamen/Meshy_AI_stylized_side_ornamen_1201161422_texture_fbx/Meshy_AI_stylized_side_ornamen_1201161422_texture.png
+     15,8 MB  Assets/ithappy/Cartoon_City_Free/Textures/Banners.png
+     15,4 MB  Assets/Resources/Videos/2_el_ano_viejo.mp4
+     12,9 MB  Assets/_3DStealthGame/Art/Models/Characters/Players/texturas Michelle/Ch03_1001_Normal.png
+     12,8 MB  Assets/principal/Models/punto/Meshy_AI_PuffyLocationPinQuad_20261203_texture_remesh_quad.fbx
+     11,5 MB  Assets/Modelos Ano Viejo/AnoViejoSentado/Meshy_AI_Ano_Viejo_Sentado_Silla_LowPoly_20261211_texture.fbx
+     11,4 MB  Assets/_3DStealthGame/Prefabs/partes corona/stylized_circlet_band/Meshy_AI_stylized_circlet_band_1201160723_texture_fbx/Meshy_AI_stylized_circlet_band_1201160723_texture.png
+     10,7 MB  Assets/Kansai University (Takatsuki)/Models/kandaiComplete.fbx
+      9,3 MB  Assets/Modelos Ano Viejo/Silla/Meshy_AI_Silla_Plastica_Fiesta_LowPoly_20261211_texture.fbx
+      9,0 MB  Assets/Resources/Videos/concha1.mp4
+      8,0 MB  Assets/Studio Horizon/Simple Building Generic Free/FBX/School.fbx
+
+ARCHIVOS QUE NINGUNA ESCENA USA: 382  (59,9 MB)
+
+Por carpeta (USADOS / SIN USAR). Si una carpeta tiene 0 usados, se puede borrar entera:
+  Assets/_3DStealthGame/Prefabs                           usados   84 ( 269,9 MB)   sin usar    1 (   6,3 MB)
+  Assets/Resources/Videos                                 usados    9 ( 255,1 MB)   sin usar    0 (   0,0 MB)
+  Assets/_3DStealthGame/Art                               usados  278 ( 206,9 MB)   sin usar   17 (   5,6 MB)
+  Assets/Kansai University (Takatsuki)/Textures           usados   41 (  43,5 MB)   sin usar    0 (   0,0 MB)
+  Assets/Harpia Games/Camping Pack                        usados   48 (   1,0 MB)   sin usar  295 (  28,5 MB)
+  Assets/principal/Models                                 usados    2 (  12,8 MB)   sin usar    6 (  14,8 MB)
+  Assets/ithappy/Cartoon_City_Free                        usados   54 (  23,5 MB)   sin usar    1 (   0,0 MB)
+  Assets/Modelos Ano Viejo/AnoViejoSentado                usados    4 (  21,8 MB)   sin usar    2 (   1,1 MB)
+  Assets/Modelos Ano Viejo/Silla                          usados    4 (  17,6 MB)   sin usar    2 (   0,9 MB)
+  Assets (sueltos)                                        usados   11 (  16,3 MB)   sin usar    4 (   0,4 MB)
+  Assets/Studio Horizon/Simple Building Generic Free      usados    5 (  11,2 MB)   sin usar    0 (   0,0 MB)
+  Assets/Kansai University (Takatsuki)/Models             usados    1 (  10,7 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/Aserrin                        usados    3 (   9,6 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/Icopor                         usados    3 (   9,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/CostalLleno                    usados    3 (   8,2 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/RopaVieja                      usados    3 (   8,1 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/AnoViejoViajero                usados    3 (   8,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/CostalMedio                    usados    3 (   7,9 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/AnoViejoBailarin               usados    3 (   7,9 MB)   sin usar    0 (   0,0 MB)
+  Assets/ithappy/Videos                                   usados    2 (   7,6 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/Artesano                       usados    3 (   7,5 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/CostalVacio                    usados    3 (   7,1 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/Retratos                       usados    3 (   6,6 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/Careta                         usados    3 (   6,4 MB)   sin usar    0 (   0,0 MB)
+  Assets/Scenes                                           usados    5 (   4,6 MB)   sin usar    0 (   0,0 MB)
+  Assets/Modelos Ano Viejo/TroncoDorado                   usados    3 (   4,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/_3DStealthGame/Audio                             usados    2 (   3,7 MB)   sin usar    0 (   0,0 MB)
+  Assets/TextMesh Pro/Resources                           usados    9 (   2,9 MB)   sin usar    0 (   0,0 MB)
+  Assets/Skyden_Games/Low Poly Environment                usados   21 (   2,8 MB)   sin usar    1 (   0,0 MB)
+  Assets/Acronym Studio - Wooden Houses Free/Models       usados    1 (   1,7 MB)   sin usar    0 (   0,0 MB)
+  Assets/Palmov Island/Low Poly Houses Free Pack          usados   69 (   1,3 MB)   sin usar    1 (   0,1 MB)
+  Assets/TextMesh Pro/Shaders                             usados    2 (   0,0 MB)   sin usar   25 (   1,3 MB)
+  Assets/Resources/Fuentes                                usados    5 (   1,2 MB)   sin usar    0 (   0,0 MB)
+  Assets/SimplePoly City - Low Poly Assets/Models         usados   36 (   0,9 MB)   sin usar    0 (   0,0 MB)
+  Assets/Palmov Island/Low Poly Environment Park          usados   51 (   0,7 MB)   sin usar    1 (   0,1 MB)
+  Assets/Resources/Sonidos                                usados    2 (   0,6 MB)   sin usar    0 (   0,0 MB)
+  Assets/LowPolyCityFree/Models                           usados   16 (   0,6 MB)   sin usar    0 (   0,0 MB)
+  Assets/Low Poly Nature Pack Lite/Models                 usados    4 (   0,1 MB)   sin usar    7 (   0,3 MB)
+  Assets/Acronym Studio - Wooden Houses Free/Textures     usados    2 (   0,4 MB)   sin usar    0 (   0,0 MB)
+  Assets/TextMesh Pro/Fonts                               usados    1 (   0,4 MB)   sin usar    1 (   0,0 MB)
+  Assets/SimplePoly City - Low Poly Assets/Textures       usados   24 (   0,3 MB)   sin usar    0 (   0,0 MB)
+  Assets/LowPolyCityFree                                  usados    0 (   0,0 MB)   sin usar    3 (   0,3 MB)   <-- NO SE USA
+  Assets/SimplePoly City - Low Poly Assets/Prefab         usados   35 (   0,2 MB)   sin usar    0 (   0,0 MB)
+  Assets/TextMesh Pro/Sprites                             usados    1 (   0,1 MB)   sin usar    2 (   0,0 MB)
+  Assets/Kansai University (Takatsuki)/Materials          usados   36 (   0,1 MB)   sin usar    0 (   0,0 MB)
+  Assets/Resources/UI                                     usados    8 (   0,1 MB)   sin usar    0 (   0,0 MB)
+  Assets/SimplePoly City - Low Poly Assets/Materials      usados   25 (   0,1 MB)   sin usar    0 (   0,0 MB)
+  Assets/Settings                                         usados    7 (   0,1 MB)   sin usar    0 (   0,0 MB)
+  Assets/LowPolyCityFree/Textures                         usados    4 (   0,1 MB)   sin usar    0 (   0,0 MB)
+  Assets/LowPolyCityFree/Prefabs                          usados   14 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/_3DStealthGame/Navigation                        usados    1 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/_3DStealthGame/Settings                          usados    0 (   0,0 MB)   sin usar    5 (   0,0 MB)   <-- NO SE USA
+  Assets/_3DStealthGame/Materials                         usados    9 (   0,0 MB)   sin usar    1 (   0,0 MB)
+  Assets/Plans                                            usados    0 (   0,0 MB)   sin usar    1 (   0,0 MB)   <-- NO SE USA
+  Assets/LowPolyCityFree/Materials                        usados    4 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/Kansai University (Takatsuki)/Shader             usados    1 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/_3DStealthGame/New Folder                        usados    0 (   0,0 MB)   sin usar    2 (   0,0 MB)   <-- NO SE USA
+  Assets/Kansai University (Takatsuki)/Prefab             usados    2 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/Low Poly Nature Pack Lite/Prefabs                usados    1 (   0,0 MB)   sin usar    1 (   0,0 MB)
+  Assets/Acronym Studio - Wooden Houses Free/Materials    usados    1 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/Low Poly Nature Pack Lite/Materials              usados    1 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/Low Poly Nature Pack Lite/Textures               usados    1 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/Acronym Studio - Wooden Houses Free/Prefabs      usados    1 (   0,0 MB)   sin usar    0 (   0,0 MB)
+  Assets/principal/Materials                              usados    0 (   0,0 MB)   sin usar    1 (   0,0 MB)   <-- NO SE USA
+  Assets/_3DStealthGame/UI                                usados    1 (   0,0 MB)   sin usar    1 (   0,0 MB)
+  Assets/SimplePoly City - Low Poly Assets/Demo           usados    0 (   0,0 MB)   sin usar    1 (   0,0 MB)   <-- NO SE USA
+  Assets/_3DStealthGame/Video                             usados    2 (   0,0 MB)   sin usar    0 (   0,0 MB)
+
+Lista completa de archivos sin usar:
+     0,00 MB  Assets/_3DStealthGame/Art/Animation/Animations/Animators/Ghost_Controller.controller
+     0,27 MB  Assets/_3DStealthGame/Art/Animation/Animations/Ghost@Walk1.fbx
+     0,00 MB  Assets/_3DStealthGame/Art/Fonts/EmilysCandy_License.txt
+     0,01 MB  Assets/_3DStealthGame/Art/Fonts/IrishGrover_License.txt
+     0,00 MB  Assets/_3DStealthGame/Art/Fonts/Underdog_License.txt
+     0,01 MB  Assets/_3DStealthGame/Art/Materials/Characters/EyeGhost.mat
+     0,02 MB  Assets/_3DStealthGame/Art/Shaders/Toon/Calculate Additional Lights.shadersubgraph
+     0,02 MB  Assets/_3DStealthGame/Art/Shaders/Toon/Calculate Lighting.shadersubgraph
+     0,04 MB  Assets/_3DStealthGame/Art/Shaders/Toon/Calculate Main Light.shadersubgraph
+     0,00 MB  Assets/_3DStealthGame/Art/Shaders/Toon/CustomLighting.hlsl
+     0,02 MB  Assets/_3DStealthGame/Art/Shaders/Toon/Direct Specular.shadersubgraph
+     0,01 MB  Assets/_3DStealthGame/Art/Shaders/Toon/Get Main Light.shadersubgraph
+     0,06 MB  Assets/_3DStealthGame/Art/Shaders/Toon/ToonShader.shadergraph
+     3,01 MB  Assets/_3DStealthGame/Art/Textures/Characters/EyeGhost_Albedo.png
+     0,79 MB  Assets/_3DStealthGame/Art/Textures/Characters/EyeGhost_MetallicSmooth.png
+     0,04 MB  Assets/_3DStealthGame/Art/Textures/Characters/EyeGhost_Normal.png
+     1,24 MB  Assets/_3DStealthGame/Art/Textures/Characters/EyeGhost_Occlusion.png
+     0,01 MB  Assets/_3DStealthGame/Materials/JuegoViejo/TarimaMadera.mat
+     0,00 MB  Assets/_3DStealthGame/New Folder/New Universal Render Pipeline Asset.asset
+     0,00 MB  Assets/_3DStealthGame/New Folder/New Universal Render Pipeline Asset_Renderer.asset
+     6,28 MB  Assets/_3DStealthGame/Prefabs/partes corona/corona completa/download (1).mp4
+     0,00 MB  Assets/_3DStealthGame/Settings/LevelA Lighting Settings.lighting
+     0,00 MB  Assets/_3DStealthGame/Settings/UI Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss
+     0,03 MB  Assets/_3DStealthGame/Settings/UniversalRenderPipelineGlobalSettings.asset
+     0,00 MB  Assets/_3DStealthGame/Settings/URP_Asset.asset
+     0,00 MB  Assets/_3DStealthGame/Settings/URP_ForwardRender_Renderer.asset
+     0,00 MB  Assets/_3DStealthGame/UI/MainUI.uxml
+     0,00 MB  Assets/Grass_Terrain.mat
+    20,99 MB  Assets/Harpia Games/Camping Pack/Demo Scenes/Camping Pack Demo Scene Data/Camping Demo Probe.exr
+     0,00 MB  Assets/Harpia Games/Camping Pack/Demo Scenes/Camping Pack Demo Scene Data/Camping Demo Skybox.mat
+     0,02 MB  Assets/Harpia Games/Camping Pack/Demo Scenes/Camping Pack Demo Scene Data/LightingData.asset
+     2,11 MB  Assets/Harpia Games/Camping Pack/Demo Scenes/Camping Pack Demo.unity
+     0,00 MB  Assets/Harpia Games/Camping Pack/Extras/Safe To Delete.txt
+     0,04 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Air bed.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Axe 1.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Axe 2.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Axe 3.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Backpack 3.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Backpack blue Prefab.png
+     0,04 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Backpack orange Prefab.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Binoculars.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Bornfire support.png
+     0,04 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Bornfire wood logs.png
+     0,05 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Bornfire.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Bottle.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Camping knife 2.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Camping lantern.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Camping liquid fuel butane.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Camping table 1.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Can 1 open.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Can 1.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Can 2 open.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Can 2.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Can 3.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Canteen 1.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Canteen 2.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Compass.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Cooler.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Garbage bag.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Guitar acustic 1.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Hat.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Hiking trail stick 1.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Light.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Lightner.png
+     0,18 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Map.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Match phophorus box.png
+     0,04 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Picinic table.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Portable stove.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Radio.png
+     0,04 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Sleeping bag.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Sunglasses.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Sunscreen.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Tend camping 1.png
+     0,04 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Tend camping 2.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Thermal insulator.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Walktalk.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Camping/Warning sign.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Cooking/Italian cefetiere.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Cooking/Kettle.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Cooking/Pan.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Cooking/Pot 2.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Food/Apple.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/Icons/Food/Banana.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Food/Cookie.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Food/Meat t bone.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Food/Pear.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Food/Snacks.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/Icons/Food/Water bottle 1.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Medical/First aid kit.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Medical/Pills bottle.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Bush 3 with flowers.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Bush 4.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Bush 5.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Flower 5.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Flower 6.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Flower allium group.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Grass 2.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Grass 3.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Grass 4.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Grass 5 big two sides.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Grass 6.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Leaves group 1.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Mushroom 3.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Mushroom 4.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Mushroom 5.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Mushroom 6.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Mushroom 7.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Mushroom 8.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Pine 1.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Pine tree 3.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Pine tree 4.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Pine tree squared curved 2.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Snake plant group.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Stump.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Tree 5 trunk.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Nature/Wood log 1.png
+     0,16 MB  Assets/Harpia Games/Camping Pack/Icons/Office/Clipboard.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Office/Pencil.png
+     0,04 MB  Assets/Harpia Games/Camping Pack/Icons/Terrains/Mountains 1.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Terrains/Simple Terrain 1.png
+     0,03 MB  Assets/Harpia Games/Camping Pack/Icons/Terrains/Simple Terrain Cliff 2 Plane.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Tools/Batterie aa.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Tools/Batterie d.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Icons/Tools/Duct tape.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/Materials/Atlas Texture Camping Pack Transparent.mat
+     0,01 MB  Assets/Harpia Games/Camping Pack/Materials/Custom Materials/Pills Bottle Material.mat
+     0,01 MB  Assets/Harpia Games/Camping Pack/Materials/Custom Materials/Warning Sign Material.mat
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Air bed.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Backpack 3.fbx
+     0,04 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Backpack blue.fbx
+     0,04 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Backpack orange.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Binoculars.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Bornfire support.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Bornfire wood logs.fbx
+     0,05 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Bornfire.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Bottle.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Camping liquid fuel butane.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Camping table 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Can 1 open.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Can 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Can 2 open.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Can 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Can 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Canteen 1.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Canteen 2.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Compass.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Cooler.fbx
+     0,04 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Guitar acustic 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Hat.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Hiking trail stick 1.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Light.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Lightner.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Portable stove.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Sleeping bag red.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Sleeping bag.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Sunglasses.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Sunscreen.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Tend camping 1.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Tend camping 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Thermal insulator.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Walktalk.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Camping/Warning sign.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Bottle/Collider Bottle - 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Bottle/Collider Bottle - 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Camping Table 1/Collider Camping Table 1 - 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Camping Table 1/Collider Camping Table 1 - 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Camping Table 1/Collider Camping Table 1 - 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Cooler/Collider Cooler - 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Cooler/Collider Cooler - 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Cooler/Collider Cooler - 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Cooler/Collider Cooler - 4.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Cooler/Collider Cooler - 5.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Cooler/Collider Cooler - 6.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Cooler/Collider Cooler - 7.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Tend Camping 1/Collider Tend Camping 1 - 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Camping/Tend Camping 2/Collider Tend Camping 2 - 1.fbx
+     0,01 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine 1/Collider Pine 1 - 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine 1/Collider Pine 1 - 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine 1/Collider Pine 1 - 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine 1/Collider Pine 1 - 4.fbx
+     0,01 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine 1/Collider Pine 1 - 5.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 3/Collider Pine tree 3 - 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 3/Collider Pine tree 3 - 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 3/Collider Pine tree 3 - 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 3/Collider Pine tree 3 - 4.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 3/Collider Pine tree 3 - 5.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 4/Collider Pine tree 4 - 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 4/Collider Pine tree 4 - 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 4/Collider Pine tree 4 - 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 4/Collider Pine tree 4 - 4.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine tree 4/Collider Pine tree 4 - 5.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2 - 1/Collider Pine Tree Squared curved 2 - 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2 - 1/Collider Pine Tree Squared curved 2 - 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2 - 1/Collider Pine Tree Squared curved 2 - 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2 - 1/Collider Pine Tree Squared curved 2 - 4.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2 - 1/Collider Pine Tree Squared curved 2 - 5.fbx
+     0,01 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2/Collider Pine Tree Squared curved 2 - 1.fbx
+     0,01 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2/Collider Pine Tree Squared curved 2 - 2.fbx
+     0,01 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2/Collider Pine Tree Squared curved 2 - 3.fbx
+     0,01 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2/Collider Pine Tree Squared curved 2 - 4.fbx
+     0,01 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Nature/Pine Tree Squared curved 2/Collider Pine Tree Squared curved 2  -5.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Terrains/Simple Terrain Cliff 2 Plane/Collider Simple Terrain Cliff 2 Plane  1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Colliders Mesh/Terrains/Simple Terrain Cliff 2 Plane/Collider Simple Terrain Cliff 2 Plane  2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Cooking/Italian cefetiere.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Cooking/Kettle.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Cooking/Pan.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Cooking/Pot 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Food/Apple.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Food/Banana.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Food/Cookie.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Food/Meat t bone.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Food/Pear.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Food/Snacks.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Food/Water bottle 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Medical/First aid kit.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Medical/Pills bottle.fbx
+     0,05 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Bush 3 with flowers.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Bush 4.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Bush 5.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Flower 5.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Flower 6.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Flower allium group.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Grass 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Grass 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Grass 4.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Grass 5 big two sides.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Grass 6.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Leaves group 1.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Mushroom 3.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Mushroom 4.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Mushroom 5.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Mushroom 6.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Mushroom 7.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Mushroom 8.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Pine 1.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Pine tree 3.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Pine tree 4.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Pine tree squared curved 2.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Snake plant group.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Nature/Tree 5 trunk.fbx
+     0,04 MB  Assets/Harpia Games/Camping Pack/Meshes/Terrains/Mountains 1.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Terrains/Simple terrain 1.fbx
+     0,03 MB  Assets/Harpia Games/Camping Pack/Meshes/Terrains/Simple terrain cliff 2 plane.fbx
+     0,02 MB  Assets/Harpia Games/Camping Pack/Meshes/Tools/Batterie aa.fbx
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Air bed.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Backpack 3.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Backpack blue Prefab.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Backpack orange Prefab.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Binoculars.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Bornfire support.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Bornfire wood logs.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Bornfire.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Bottle.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Camping liquid fuel butane.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Camping table 1.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Can 1 open.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Can 1.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Can 2 open.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Can 2.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Can 3.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Canteen 1.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Canteen 2.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Compass.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Cooler.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Guitar acustic 1.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Hat.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Hiking trail stick 1.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Light.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Lightner.prefab
+     0,02 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Portable stove.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Sleeping Bag Orange.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Sleeping bag.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Sunglasses.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Sunscreen.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Tend camping 1.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Tend camping 2.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Thermal insulator.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Walktalk.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Camping/Warning sign.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Cooking/Italian cefetiere.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Cooking/Kettle.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Cooking/Pan.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Cooking/Pot 2.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Food/Apple.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Food/Banana.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Food/Cookie.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Food/Meat t bone.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Food/Pear.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Food/Snacks.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Food/Water bottle 1.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Medical/First aid kit.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Medical/Pills bottle.prefab
+     0,03 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Bush 3 with flowers.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Bush 4.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Bush 5.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Flower 5.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Flower 6.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Flower allium group.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Grass 2.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Grass 3.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Grass 4.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Grass 5 big two sides.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Grass 6.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Leaves group 1.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Mushroom 3.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Mushroom 4.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Mushroom 5.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Mushroom 6.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Mushroom 7.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Mushroom 8.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Pine 1.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Pine tree 3.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Pine tree 4.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Pine tree squared curved 2.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Snake plant group.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Nature/Tree 5 trunk.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Terrains/Mountains 1.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Terrains/Simple Terrain 1.prefab
+     0,01 MB  Assets/Harpia Games/Camping Pack/Prefabs/Terrains/Simple Terrain Cliff 2 Plane.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Prefabs/Tools/Batterie aa.prefab
+     0,00 MB  Assets/Harpia Games/Camping Pack/Textures/Custom/Pills Bottle texture.png
+     0,02 MB  Assets/Harpia Games/Camping Pack/Textures/Custom/Warning Sign Texture.png
+     0,01 MB  Assets/Harpia Games/Camping Pack/URP Extract Me.unitypackage
+     0,04 MB  Assets/InputSystem_Actions.inputactions
+     0,00 MB  Assets/ithappy/Cartoon_City_Free/Render_Pipeline_Convert/Render_Pipeline_Instructions_Unity_2021.txt
+     0,08 MB  Assets/Low Poly Nature Pack Lite/Models/dead_tree.fbx
+     0,04 MB  Assets/Low Poly Nature Pack Lite/Models/flower02_yellow.fbx
+     0,02 MB  Assets/Low Poly Nature Pack Lite/Models/grass01.fbx
+     0,02 MB  Assets/Low Poly Nature Pack Lite/Models/hat_mushroom_brown.fbx
+     0,03 MB  Assets/Low Poly Nature Pack Lite/Models/pine01.fbx
+     0,05 MB  Assets/Low Poly Nature Pack Lite/Models/tent_blue.fbx
+     0,05 MB  Assets/Low Poly Nature Pack Lite/Models/tent_red.fbx
+     0,00 MB  Assets/Low Poly Nature Pack Lite/Prefabs/tree_dead02.prefab
+     0,04 MB  Assets/LowPolyCityFree/Buildings.json
+     0,01 MB  Assets/LowPolyCityFree/Documentation.pdf
+     0,27 MB  Assets/LowPolyCityFree/Scenes.json
+     0,17 MB  Assets/lucid-origin_2D_stylized_visual_novel_character_avatar_portrait_joyful_person_with_face_paint-0.jpg
+     0,19 MB  Assets/lucid-origin_2D_stylized_visual_novel_character_avatar_portrait_vibrant_Andean_indigenous_dan-0.jpg
+     0,01 MB  Assets/Modelos Ano Viejo/AnoViejoSentado/Meshy_AI_Ano_Viejo_Sentado_Silla_LowPoly_20261211_texture_metallic.png
+     1,07 MB  Assets/Modelos Ano Viejo/AnoViejoSentado/Meshy_AI_Ano_Viejo_Sentado_Silla_LowPoly_20261211_texture_roughness.png
+     0,01 MB  Assets/Modelos Ano Viejo/Silla/Meshy_AI_Silla_Plastica_Fiesta_LowPoly_20261211_texture_metallic.png
+     0,89 MB  Assets/Modelos Ano Viejo/Silla/Meshy_AI_Silla_Plastica_Fiesta_LowPoly_20261211_texture_roughness.png
+     0,15 MB  Assets/Palmov Island/Low Poly Environment Park/guideline.pdf
+     0,15 MB  Assets/Palmov Island/Low Poly Houses Free Pack/guideline.pdf
+     0,01 MB  Assets/Plans/recorrido-aj-franja-central-navmesh.md
+     0,00 MB  Assets/principal/Materials/pasto mapa.mat
+     0,00 MB  Assets/principal/Models/punto/Materials/Meshy_AI_PuffyLocationPinQuad_20261203_texture_remesh_quad.mat
+     8,35 MB  Assets/principal/Models/punto/Meshy_AI_PuffyLocationPinQuad_20261203_texture_remesh_quad.png
+     0,02 MB  Assets/principal/Models/punto/Meshy_AI_PuffyLocationPinQuad_20261203_texture_remesh_quad_metallic.png
+     2,16 MB  Assets/principal/Models/punto/Meshy_AI_PuffyLocationPinQuad_20261203_texture_remesh_quad_metallic_roughness.png
+     3,21 MB  Assets/principal/Models/punto/Meshy_AI_PuffyLocationPinQuad_20261203_texture_remesh_quad_normal.png
+     1,04 MB  Assets/principal/Models/punto/Meshy_AI_PuffyLocationPinQuad_20261203_texture_remesh_quad_roughness.png
+     0,00 MB  Assets/SimplePoly City - Low Poly Assets/Demo/SimplePoly City - Low Poly Assets_Demo SceneSettings.lighting
+     0,00 MB  Assets/Skyden_Games/Low Poly Environment/En Lighting.lighting
+     0,00 MB  Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+     0,01 MB  Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+     0,01 MB  Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader
+     0,02 MB  Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader
+     0,02 MB  Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader
+     0,01 MB  Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+     0,01 MB  Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+     0,29 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+     0,28 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph
+     0,01 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+     0,01 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+     0,02 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SpaceWarp.shader
+     0,02 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD SpaceWarp.shader
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+     0,01 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+     0,28 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph
+     0,28 MB  Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMPro.cginc
+     0,01 MB  Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+     0,00 MB  Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+     0,00 MB  Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+     0,00 MB  Assets/TextMesh Pro/Sprites/EmojiOne.json
+
+Scripts (.cs) fuera de carpetas Editor que ninguna escena tiene puestos (pueden usarse desde código, revisar antes de borrar):
+  Assets/_3DStealthGame/Scripts/MapNavigation/BienvenidaMapa.cs
+  Assets/_3DStealthGame/Scripts/MapNavigation/InfoRecorrido.cs
+  Assets/_3DStealthGame/Scripts/MapNavigation/RecorridoMapa.cs
+  Assets/_3DStealthGame/Scripts/MapNavigation/VideoPunto.cs
+  Assets/_3DStealthGame/Scripts/Observer.cs
+  Assets/_3DStealthGame/Scripts/Personajes/PersonajeSeleccionado.cs
+  Assets/_3DStealthGame/Scripts/UI/TemaContorno.cs
+  Assets/_3DStealthGame/Scripts/UI/TemaGuardianes.cs
+  Assets/_3DStealthGame/Scripts/UI/TemaIgnorar.cs
+  Assets/Harpia Games/Camping Pack/Extras/CampingPackCanvas.cs
+  Assets/Harpia Games/Camping Pack/Extras/CampingPackWelcome.cs
+  Assets/LowPolyCityFree/Runtime/LPC_Flicker.cs
+  Assets/MirarAlJugador.cs
+  Assets/RecorridoInicialViejo.cs
+  Assets/SolidosTaller.cs
+  Assets/TutorialInfo/Scripts/Readme.cs
+
+Scripts que usan los controles VIEJOS (Input Manager):
+  Assets/Editor/ReporteProyecto.cs  (ninguna escena lo usa)
+      línea 89: if (l.Contains("Input.Get") || l.Contains("Input.mouse") || l.Contains("Input.anyKey") || l.Contains("Input.touch") || l.Contains("StandaloneInputModule"))
+      línea 99: sb.AppendLine("Escenas que tienen el EventSystem viejo (StandaloneInputModule):");
+  Assets/DanzanteMiniGame.cs  (SE USA)
+      línea 64: if (isGameActive && !isCompleted && Input.GetKeyDown(KeyCode.Space))
+  Assets/PlayerFootsteps.cs  (SE USA)
+      línea 29: float inputX = Input.GetAxisRaw("Horizontal");
+      línea 30: float inputZ = Input.GetAxisRaw("Vertical");
+
+Escenas que tienen el EventSystem viejo (StandaloneInputModule):
+  Assets/Scenes/mapa.unity
